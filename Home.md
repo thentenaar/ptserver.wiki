@@ -1,6 +1,23 @@
 
 ## Getting Started
 
+### Obtaining the Client
+
+The [client versions](https://github.com/thentenaar/ptserver/Client-Versions)
+page contains a list of versions and where to obtain them. You can also
+navigate to a specific version using the page navigation tool in the
+sidebar.
+
+### Registry Settings
+
+In order for the client to figure out where to connect, it typically
+uses the following registry keys:
+
+|                   Key                       |   Type    | Contents                               |
+| ------------------------------------------- | --------- | -------------------------------------- |
+| ``HKEY_CURRENT_USER\Software\Paltalk\host`` | REG_SZ    | Server IPv4 Address (numbers-and-dots) |
+| ``HKEY_CURRENT_USER\Software\Paltalk\port`` | REG_DWORD | Server TCP port number (5001)          |
+
 ### DNS Settings
 
 Paltalk uses a wide variety of various hostnames for a whole array of
@@ -10,7 +27,10 @@ point to once-utilized IP addresses.
 You'll want to add the following to your ``/etc/hosts`` (or
 ``C:\windows\system32\drivers\etc\hosts`` for the client.)
 You may substitute the IP address of the machine running the server
-for ``127.0.0.1``:
+for ``127.0.0.1``.
+
+<details>
+<summary>Hosts Entries</summary>
 
 ```
 127.0.0.1   www.paltalk.com
@@ -31,6 +51,6 @@ for ``127.0.0.1``:
 127.0.0.1   home.paltalk.com
 127.0.0.1   www.palpersonals.com
 127.0.0.1   trk.kissmetrics.com
-127.0.0.1   www.google-analytics.com
 ```
+</details>
 

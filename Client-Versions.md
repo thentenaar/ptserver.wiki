@@ -10,7 +10,7 @@ Primarily, I've used these builds for the reverse-engineering work:
 - 9.1   build 205
 - 8.2   build 118
 - 7.0.4 build 63
-- 5.1   build 538
+- 5.1   PV 75 build 538
 
 Some client versions will need to be patched in order to work with
 ``ptserver``. The link to download the patch file will be directly
@@ -49,10 +49,21 @@ Installer SHA3: 24798e9a84381cc69ddfafe44bc9d10e9c26e1c3f830309b8ce8a6ae4b0cf0bc
 registration flow. Seems they either hid, or forgot to include, the
 reigstration option in this version.
 
-2. Periodically changes the ``host`` registry value to ``199.106.211.53``,
+2. When sending a file to any version 7.x or greater, the filename
+``file.dat`` will be sent when initiating the tranfer. This is due to
+the way the file transfer protocol changed after the 5.x series.
+
+3. Uses a fixed port, ``2090`` for incoming file transfers. If you're
+behind a NAT, be sure to forward that port to the client.
+
+4. Periodically changes the ``host`` registry value to ``199.106.211.53``,
 a hard-coded default, if it fails to download ``location2.txt``. If you
 already have the ``host`` and ``port`` set in your registry, the patch
 will prevent the client from overwriting them.
+
+5. This version predates the ignore user in room feature, thus I've added
+a slash command in ``ptserver`` to allow 5.x to join in on the fun.
+``/ignore user on|off`` (``/i`` for short.)
 
 ### Bugs
 
@@ -86,6 +97,23 @@ Installer SHA3: 02dad903c6809acda4cbfd50d88a94f45bb94335cf997ea70713985ec24284f3
 ```
 
 - [Download](https://web.archive.org/web/20050302234720/http://download.paltalk.com:80/download/0.x/pal_install.exe)
+- [IPS Patchset](https://github.com/thentenaar/ptserver/raw/refs/heads/master/patch/paltalk-7.0.4.63.ips)
+
+### Bugs
+
+1. When in a room, if the user requests and unrequests the mic, and the
+client receives the usual ``ROOM_HAND_DOWN`` packet, the client echoes
+the ``ROOM_HAND_DOWN`` request back to the server ad infinitum. ``ptserver``
+will refrain from sending the packet in this case.
+
+<details>
+<summary>Patches</summary>
+
+| Offset    |      Old       |     New        |        Description          | Instruction                |
+| --------- | -------------- | -------------- | --------------------------- | -------------------------- |
+| 0x2ce22   | 75             | eb             | Don't spam ROOM_HAND_DOWN   | jmp ret                    |
+
+</details>
 
 ## Paltalk 8.1
 
@@ -345,6 +373,7 @@ Requires patches to use.
 | 0x4635be  | 08             | 06             | Header size adjustment      | add eax, 6                 |
 | 0x4635c9  | 08             | 06             | Header size adjustment      | push 6                     |
 | 0x4635d2  | 08             | 06             | Header size adjustment      | cmp eax, 6                 |
+| 0x47be82  | e8 39 05 00 00 | 83 c4 18 90 90 | Disable google analytics    | add esp, 18h ; nop x2      |
 
 </details>
 
