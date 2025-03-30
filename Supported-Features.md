@@ -54,7 +54,7 @@
 | Ignore User in Room      |  :memo:             | :white_check_mark: | :white_check_mark: | :white_check_mark:  |                    |                    |
 | Mic Request / Raise Hand |  :white_check_mark: | :warning: :dragon: | :white_check_mark: | :white_check_mark:  |                    |                    |
 | Room Admin               |  :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark:  |                    |                    |
-| Room Audio               |  :hourglass:        | :hourglass:        | :hourglass:        | :hourglass:         |                    |                    |
+| Room Audio               |  :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark:  |                    |                    |
 | Room Video               |  :grey_question:    | :grey_question:    | :grey_question:    | :grey_question:     | :grey_question:    | :grey_question:    |
 | Room Search              |  :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark:  |                    |                    |
 | User-to-User Voice       |  :grey_question:    | :grey_question:    | :grey_question:    | :grey_question:     | :grey_question:    | :grey_question:    |
