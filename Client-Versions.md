@@ -29,6 +29,29 @@ with one of the following tools:
 The patches are given in a table also, in case you'd rather apply them
 manually.
 
+## Paltalk 5.0
+
+```
+Circa:          December 2002
+Build Number:   482
+SHA1:           aeab6de44efe74d1d6b56660e85bdf4aa29bb6e6
+SHA3-512:       90f863df259385c33153efe47f3b73922dfe80eae002cc4a465a482580536eb5cb4f8b730ecb92fd278d5c8a784d15e1e77ba19248dcf41e4d81e294a46492b0
+Installer SHA1: 4bbe52212819acc373c3052b961f43a16d546d7f
+Installer SHA3: 1176b11a231454ef93dd89c90d4c33233aaa0c3984ff21895cf57030fb31290036142184a26378e88e1aeabb9de893d0c6569840f026dea01492f2f47a30a9e3
+```
+
+- [Download](https://web.archive.org/web/20030124013025/http://download.paltalk.com:80/download/0.x/pal_install.exe)
+
+### Notes
+
+1. This version was packed with [wwpack32](https://www.wwpack32.venti.pl/).
+   Later versions ceased using a packer at all.
+
+**Other Builds**
+
+- [5.0 PV71 Build 488 (Mar. 2003)](https://web.archive.org/web/20030401210134/http://download.paltalk.com:80/download/0.x/pal_install.exe)
+- [5.0 PV71 Build 496 (May  2003)](https://web.archive.org/web/20031202195905/http://download.paltalk.com:80/download/0.x/pal_install.exe)
+
 ## Paltalk 5.1
 
 ```
