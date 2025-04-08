@@ -18,6 +18,11 @@ uses the following registry keys:
 | ``HKEY_CURRENT_USER\Software\Paltalk\host`` | REG_SZ    | Server IPv4 Address (numbers-and-dots) |
 | ``HKEY_CURRENT_USER\Software\Paltalk\port`` | REG_DWORD | Server TCP port number (5001)          |
 
+If these are not present, the client will reach out to the server over
+HTTP to obtain the location. ``ptserver`` needs the ``-x`` option to
+convey the IP address the client should connect to (if it isn't
+``127.0.0.1``.)
+
 ### DNS Settings
 
 Paltalk uses a wide variety of various hostnames for a whole array of
@@ -37,6 +42,8 @@ for ``127.0.0.1``.
 127.0.0.1   advertising.paltalk.com
 127.0.0.1   router.paltalk-entry.com
 127.0.0.1   pt-entry.paltalk.com
+127.0.0.1   service.paltalk.com
+127.0.0.1   commerce.paltalk.com
 127.0.0.1   register.paltalk.com
 127.0.0.1   connect.paltalk.com
 127.0.0.1   connect.paltalkconnect.com
