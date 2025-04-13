@@ -265,6 +265,30 @@ Installer SHA1: 3f959c7236fd99000e5894172f407b344c148547
 Installer SHA3: c15d09b3b0589f2d033cf6e7b9ba8ad7e39b609b249637fe4bcb8870d1de297d067bf86b0b02082b63cb5255e46d1172693a223442a7a8c133f824be8dcee48f
 ```
 
+- [Download](https://web.archive.org/web/20120712060401/https://www.paltalk.com/download/0.x/pal_install_r17721.exe)
+- [IPS Patchset](https://github.com/thentenaar/ptserver/raw/refs/heads/master/patch/paltalk-10.2.456.ips)
+
+### Notes
+
+Requires patches to use.
+
+### Bugs
+
+1. When checking the ``ei`` field in the user data packet, the client
+   treats the number (representing the server ip) as signed, thus if the
+   first octet of the ip address is > 127, it's interpreted as ``LONG_MAX``
+   causing the check to fail, and the client to exit after a few seconds.
+
+<details>
+<summary>Patches</summary>
+
+| Offset    |      Old       |     New        |        Description          | Instruction                |
+| --------- | -------------- | -------------- | --------------------------- | -------------------------- |
+| 0x31553e  | 74             | eb             | Always send packet headers  | jmp short $+7              |
+| 0x31f444  | 74             | eb             | Don't fail ei matching      | jmp short $+66             |
+
+</details>
+
 **Other Builds**
 
 - [10.2 Build 474 (Oct. 2012)](https://web.archive.org/web/20121115203318/http://download.paltalk.com:80/download/0.x/pal_install.exe)
