@@ -98,7 +98,6 @@ a slash command in ``ptserver`` to allow 5.x to join in on the fun.
 
 | Offset    |      Old       |     New        |        Description           | Instruction
 | --------- | -------------- | -------------- | ---------------------------- | ---------------------- |
-| 0xbf5b    | 74 10 83 7d f8 | e9 cc 00 00 00 | Don't download location2.txt | jmp read_from_registry |
 | 0x08f6e0  | e8 7b 09 f8 ff | 90 90 90 90 90 | Don't reject completed xfers | nop x5                 |
 
 </details>

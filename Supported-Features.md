@@ -20,23 +20,23 @@
 | Password Reset           |  :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark:  |                    |                    |
 | Email Confirmation       |  :grey_question:    | :grey_question:    | :grey_question:    | :grey_question:     | :grey_question:    | :grey_question:    |
 | Client Ban               |  :grey_question:    | :grey_question:    | :grey_question:    | :grey_question:     | :grey_question:    | :grey_question:    |
-| Privacy Setting          |  :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark:  |                    |                    |
-| Buddy List               |  :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark:  |                    |                    |
+| Privacy Setting          |  :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark:  | :white_check_mark: |                    |
+| Buddy List               |  :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark:  | :white_check_mark: |                    |
 | User Search              |  :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark:  | :white_check_mark: |                    |
-| Add Buddy                |  :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark:  |                    |                    |
-| Remove Buddy             |  :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark:  |                    |                    |
-| Block Buddy              |  :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark:  |                    |                    |
-| Unblock Buddy            |  :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark:  |                    |                    |
-| Set Buddy Display Name   |  :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark:  |                    |                    |
+| Add Buddy                |  :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark:  | :white_check_mark: |                    |
+| Remove Buddy             |  :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark:  | :white_check_mark: |                    |
+| Block Buddy              |  :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark:  | :white_check_mark: |                    |
+| Unblock Buddy            |  :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark:  | :white_check_mark: |                    |
+| Set Buddy Display Name   |  :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark:  | :white_check_mark: |                    |
 | Send File Transfer       |  :warning: :memo:   | :white_check_mark: | :white_check_mark: | :white_check_mark:  |                    |                    |
 | Receive File Transfer    |  :warning: :memo:   | :white_check_mark: | :white_check_mark: | :white_check_mark:  |                    |                    |
 | Send Screenshot          |  :interrobang:      | :interrobang:      | :interrobang:      | :white_check_mark:  |                    |                    |
-| Status Update            |  :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark:  |                    |                    |
-| Status Message           |  :interrobang:      | :interrobang:      | :white_check_mark: | :white_check_mark:  |                    |                    |
-| Send IM                  |  :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark:  |                    |                    |
-| Receive IM               |  :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark:  |                    |                    |
-| Send Nudge               |  :interrobang:      | :interrobang:      | :white_check_mark: | :white_check_mark:  |                    |                    |
-| Receive Nudge            |  :interrobang:      | :interrobang:      | :white_check_mark: | :white_check_mark:  |                    |                    |
+| Status Update            |  :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark:  | :white_check_mark: |                    |
+| Status Message           |  :interrobang:      | :interrobang:      | :white_check_mark: | :white_check_mark:  | :white_check_mark: |                    |
+| Send IM                  |  :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark:  | :white_check_mark: |                    |
+| Receive IM               |  :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark:  | :white_check_mark: |                    |
+| Send Nudge               |  :interrobang:      | :interrobang:      | :white_check_mark: | :white_check_mark:  | :white_check_mark: |                    |
+| Receive Nudge            |  :interrobang:      | :interrobang:      | :white_check_mark: | :white_check_mark:  | :white_check_mark: |                    |
 | SuperIM                  |  :interrobang:      | :interrobang:      | :interrobang:      |                     |                    |                    |
 | Category List            |  :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark:  | :white_check_mark: |                    |
 | Subcategory List         |  :interrobang:      | :interrobang:      | :white_check_mark: | :white_check_mark:  | :white_check_mark: |                    |
