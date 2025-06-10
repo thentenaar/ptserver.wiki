@@ -3,7 +3,7 @@
 
 ### Obtaining the Client
 
-The [client versions](https://github.com/thentenaar/ptserver/Client-Versions)
+The [client versions](https://github.com/thentenaar/ptserver/wiki/Client-Versions)
 page contains a list of versions and where to obtain them. You can also
 navigate to a specific version using the page navigation tool in the
 sidebar.
